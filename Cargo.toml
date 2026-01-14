@@ -1,0 +1,27 @@
+[package]
+name = "arc-cli"
+version = "0.1.0"
+edition = "2021"
+authors = ["APRK <Advaith Praveen>"]
+description = "Universal, High-Performance AI Coding Agent"
+
+[dependencies]
+tokio = { version = "1.32", features = ["full"] }
+reqwest = { version = "0.11", features = ["json", "stream"] }
+serde = { version = "1.0", features = ["derive"] }
+serde_json = "1.0"
+clap = { version = "4.4", features = ["derive"] }
+crossterm = "0.27"
+ratatui = "0.26" # We might use this for specific views, or stick to raw crossterm for REPL
+rustyline = "12.0" # For the input bar
+colored = "2.0" # Easy coloring
+dirs = "5.0" # To find home directory
+dotenv = "0.15"
+futures = "0.3"
+indicatif = "0.17" # For spinners (Claude Code style)
+async-trait = "0.1"
+strip-ansi-escapes = "0.2"
+textwrap = "0.16"
+dialoguer = "0.11"
+toml = "0.9.11"
+bytes = "1.11.0"
